@@ -7,6 +7,15 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.4.1] — 2026-11-28
+
+### Changed
+
+- README: the note about the "Google hasn't verified this app" screen is gone — this
+  server's only scope, `webmasters`, is non-sensitive.
+- Login texts mention that screen only as a possibility: `start_login`, the `access_denied`
+  advice and `setup_instructions` (`@a1-x-tech/mcp-google-auth` 0.1.4).
+
 ## [1.4.0] — 2026-11-21
 
 ### Added
@@ -166,7 +175,9 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 ### Added
 - npm name reservation stub.
 
-[Unreleased]: https://github.com/A1-x-Tech/mcp-google-search-console/compare/v1.3.2...HEAD
+[Unreleased]: https://github.com/A1-x-Tech/mcp-google-search-console/compare/v1.4.1...HEAD
+[1.4.1]: https://github.com/A1-x-Tech/mcp-google-search-console/releases/tag/v1.4.1
+[1.4.0]: https://github.com/A1-x-Tech/mcp-google-search-console/releases/tag/v1.4.0
 [1.3.2]: https://github.com/A1-x-Tech/mcp-google-search-console/releases/tag/v1.3.2
 [1.3.1]: https://github.com/A1-x-Tech/mcp-google-search-console/releases/tag/v1.3.1
 [1.3.0]: https://github.com/A1-x-Tech/mcp-google-search-console/releases/tag/v1.3.0
